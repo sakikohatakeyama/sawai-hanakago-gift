@@ -79,6 +79,14 @@ section > *{position:relative;z-index:2}
 .notes-f{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:12px 0 14px;list-style:none}
 .notes-f li{background:#fff;color:var(--ink);font-size:14.5px;font-weight:700;padding:2px 12px;border-radius:3px}
 .notes-f li::before{content:"✿ ";color:var(--pink)}
+.cf{display:flex;align-items:center;gap:14px}
+.cf-img{flex:none;width:112px}
+.cf-img img{width:100%;height:auto}
+.cf-head{flex:1;min-width:0}
+.cf-head .jp{font-size:24px;font-weight:700;letter-spacing:.08em;line-height:1.35}
+.cf-head .en{font-family:var(--en);font-size:13px;letter-spacing:.08em;display:inline-block;padding:0 2px 2px;border-bottom:2px solid var(--yellow)}
+.cf-head .tags{justify-content:flex-start;flex-direction:column;gap:4px;margin-top:8px;font-size:14px;line-height:1.5}
+.cf + .notes-f{margin-top:14px}
 .hr{width:60px;height:1px;background:rgba(255,255,255,.7);margin:26px auto}
 
 /* シーン */
@@ -146,30 +154,52 @@ section > *{position:relative;z-index:2}
     <figure class="hx"><div class="hex"><img src="images/crop-packs.jpg" alt="ドリップコーヒー" style="object-position:28% 50%"></div><figcaption><span class="jp">ドリップコーヒー</span><span class="en">Drip coffee</span></figcaption></figure>
     <figure class="hx"><div class="hex"><img src="images/crop-basket.jpg" alt="花かご"></div><figcaption><span class="jp">手さげの花かご</span><span class="en">Basket package</span></figcaption></figure>
   </div>
-  <p class="txt" style="margin-top:22px;font-size:16px">ドリップコーヒー：<br><span class="tbd">種類数・袋数 要確認</span><br>お花：<span class="tbd">素材（造花など）要確認</span></p>
+  <p class="txt" style="margin-top:22px;font-size:16px">ドリップコーヒー：5種<br><span class="tbd">袋数 要確認</span><br>お花：<span class="tbd">素材（造花など）要確認</span></p>
 </section>
 
 <!-- 03 POINT1 コーヒー -->
 <section id="03_POINT1_コーヒー">
 
   <p class="pt-no">POINT<b>01</b></p>
-  <h2 class="ttl">カップ1杯ずつの<br>ドリップコーヒー</h2>
+  <h2 class="ttl">5つの味わいを<br>1杯ずつ</h2>
   <div class="plate sq"><img src="images/crop-packs.jpg" alt="モカ・レディーとクイーンシバのドリップコーヒー"></div>
-  <p class="txt">お湯をそそぐだけの<br>ドリップバッグなので、<br>器具がなくても<br><b class="mk">いれたての1杯</b>が楽しめます。</p>
+  <p class="txt">香りも味わいも違う<br>5種類のドリップコーヒー。<br>お湯をそそぐだけなので、<br>器具がなくても<br><b class="mk">いれたての1杯</b>が楽しめます。</p>
 
   <div class="hr"></div>
-  <div class="name"><p class="jp">モカ・レディー</p><span class="en">MOCHA LADY</span></div>
-  <ul class="tags"><li><span>産地</span>エチオピア</li><li><span>焙煎</span>ハイロースト（中強煎り）</li></ul>
-  <ul class="notes-f"><li>花のような香り</li><li>プラムの甘み</li><li>酸味と苦みのバランス</li></ul>
+  <div class="cf">
+    <div class="cf-img"><img src="images/pk-mocha.png" alt="モカ・レディーのパッケージ"></div>
+    <div class="cf-head"><p class="jp">モカ・レディー</p><span class="en">MOCHA LADY</span><ul class="tags"><li><span>産地</span>エチオピア</li><li><span>焙煎</span>中強煎り</li></ul></div>
+  </div>
+  <ul class="notes-f"><li>花のような香り</li><li>プラムの甘み</li><li>バランスのよい味</li></ul>
   <p class="txt">ふわっと広がる果実のような<br>香りと、プラムを思わせる<br><b class="mk">やさしい甘み</b>が特徴のモカ。<br>酸味と苦みのバランスがよく、<br>ブラックでも飲みやすい<br>やわらかな口当たりです。</p>
-
-  <div class="hr"></div>
-  <div class="name red"><p class="jp">クイーンシバ</p><span class="en">Queen Sheba</span></div>
-  <ul class="tags"><li><span>産地</span>エチオピア</li><li><span>タイプ</span>モカ</li></ul>
+<div class="hr"></div>
+  <div class="cf">
+    <div class="cf-img"><img src="images/pk-blend.png" alt="モカブレンドのパッケージ"></div>
+    <div class="cf-head"><p class="jp">モカブレンド</p><span class="en">MOCHA BLEND</span><ul class="tags"><li><span>産地</span>エチオピア・コロンビア・<br>ブラジル ほか</li><li><span>焙煎</span>中強煎り</li></ul></div>
+  </div>
+  <ul class="notes-f"><li>華やかな香り</li><li>モカの甘さ</li><li>やわらかな口当たり</li></ul>
+  <p class="txt">澤井珈琲の実店舗で<br>女性にいちばん人気のブレンド。<br>モカ特有の甘さを活かした<br><b class="mk">やさしく華やかな香り</b>。<br>酸味と苦みがとけ合う<br>やわらかな口当たりです。</p>
+<div class="hr"></div>
+  <div class="cf">
+    <div class="cf-img"><img src="images/pk-cleo.jpg" alt="クレオパトラのパッケージ"></div>
+    <div class="cf-head"><p class="jp">クレオパトラ</p><span class="en">CleoPatra</span><ul class="tags"><li><span>産地</span>コロンビア</li></ul></div>
+  </div>
+  <ul class="notes-f"><li>優雅な香り</li><li>雑味のない味わい</li><li>手摘みの完熟豆</li></ul>
+  <p class="txt">雑味がなく、<b class="mk">優雅な香り</b>が広がる<br>コロンビアの最高級品質コーヒー。<br>完熟した赤い実だけを手摘みし、<br>水洗いのあと天日で<br>乾燥させています。</p>
+<div class="hr"></div>
+  <div class="cf">
+    <div class="cf-img"><img src="images/pk-sheba.jpg" alt="クイーンシバのパッケージ"></div>
+    <div class="cf-head"><p class="jp">クイーンシバ</p><span class="en">Queen Sheba</span><ul class="tags"><li><span>産地</span>エチオピア</li></ul></div>
+  </div>
   <ul class="notes-f"><li>ブルーベリーの香り</li><li>完熟プラムの甘み</li><li>フルボディ</li></ul>
-  <p class="txt">コーヒー発祥の地といわれる<br>エチオピアの希少なモカ。<br>フレッシュなブルーベリーの<br>ような香りと、<br>完熟プラムのような<br><b class="mk">優雅な甘み</b>。<br>ワインを思わせる<br>エキゾチックな香味で、<br>飲みごたえもしっかり。</p>
-
-  <p class="txt" style="margin-top:30px;font-size:14px">※そのほかのコーヒー：<br><span class="tbd">種類・味わい 要確認</span></p>
+  <p class="txt">コーヒー発祥の地といわれる<br>エチオピアの希少なモカ。<br>フレッシュなブルーベリーの<br>ような香りと、<br>完熟プラムのような<br><b class="mk">優雅な甘み</b>。<br>ワインを思わせる<br>エキゾチックな香味です。</p>
+<div class="hr"></div>
+  <div class="cf">
+    <div class="cf-img"><img src="images/pk-edel.jpg" alt="エーデルワイスのパッケージ"></div>
+    <div class="cf-head"><p class="jp">エーデルワイス</p><span class="en">EdelWeiss</span><ul class="tags"><li><span>産地</span>タンザニア</li></ul></div>
+  </div>
+  <ul class="notes-f"><li>柔らかな酸味</li><li>甘みと苦みの調和</li><li>豊かな香り</li></ul>
+  <p class="txt">肥沃な赤土と豊富な雨に<br>恵まれたエーデルワイス農園で<br>育ったコーヒー。<br><b class="mk">柔らかな酸味</b>を中心に、<br>甘みと苦み、豊かな香りを<br>かね備えています。</p>
 </section>
 
 <!-- 04 POINT2 お花 -->
@@ -201,9 +231,9 @@ section > *{position:relative;z-index:2}
     <dl><dt>商品名</dt><dd>花かごギフト <span class="tbd">正式名称 要確認</span></dd></dl>
     <dl><dt>内容</dt><dd>
       ・お花の花束 1束<br>
-      ・ドリップコーヒー<br>　<span class="tbd">種類・袋数（例：8g×○袋）</span><br>
+      ・ドリップコーヒー 5種<br>　モカ・レディー／モカブレンド／<br>　クレオパトラ／クイーンシバ／<br>　エーデルワイス<br>　<span class="tbd">各8g×○袋</span><br>
       ・花かご型パッケージ</dd></dl>
-    <dl><dt>産地</dt><dd>【モカ・レディー】エチオピア<br>【クイーンシバ】エチオピア</dd></dl>
+    <dl><dt>産地</dt><dd>【モカ・レディー】エチオピア<br>【モカブレンド】エチオピア・コロンビア・ブラジル ほか<br>【クレオパトラ】コロンビア<br>【クイーンシバ】エチオピア<br>【エーデルワイス】タンザニア</dd></dl>
     <dl><dt>サイズ</dt><dd><span class="tbd">幅○×奥行○×高さ○cm</span></dd></dl>
     <dl><dt>賞味期限</dt><dd><span class="tbd">○日以上</span></dd></dl>
     <dl><dt>保存方法</dt><dd>高温多湿を避け冷所に保存してください</dd></dl>
