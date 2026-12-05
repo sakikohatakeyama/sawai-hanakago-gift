@@ -7,274 +7,307 @@
 <title>澤井珈琲 花かごギフト（ドリップコーヒー＆お花）</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500;700;900&display=swap" rel="stylesheet">
 <style>
 :root{
-  --pink:#f3b9cb; --pink2:#fbe5ec; --pink3:#fdf2f5;
-  --rose:#a8203d; --rose2:#7e1630;
-  --gold:#b98f45; --gold2:#d9b97a;
-  --cream:#fbf7f0; --basket:#ecdcbb; --basket2:#dcc496;
-  --ink:#4a2b31;
+  --teal:#58aeab; --teal2:#4a9f9c; --teal3:#e6f3f2;
+  --red:#c8283f; --pink:#ef8fa8; --yellow:#ffe14d; --gold:#c9a24e;
+  --ink:#3d3436; --white:#fff;
   --en:"Jost","Helvetica Neue",Arial,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
-body{background:#eadfd6;color:var(--ink);font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;font-size:18px;line-height:1.85;letter-spacing:.03em;font-weight:500}
+body{background:#cfe5e3;color:#fff;font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;font-size:18px;line-height:1.9;letter-spacing:.06em;font-weight:500}
 img{display:block;width:100%;height:auto}
-.page{max-width:750px;margin:0 auto;background:var(--cream);overflow:hidden}
+.page{max-width:750px;margin:0 auto;background:var(--teal);overflow:hidden}
 b,strong{font-weight:700}
-.en{font-family:var(--en);letter-spacing:.16em}
-.mk{background:linear-gradient(transparent 62%,rgba(243,185,203,.75) 62%)}
-.rose{color:var(--rose)}
-/* 未支給の情報 */
-.tbd{background:#fff36b;color:#5a4a00;font-weight:700;padding:0 4px;font-size:.9em}
+.tbd{background:#fff36b;color:#5a4a00;font-weight:700;padding:0 4px;font-size:.9em;letter-spacing:.02em}
 
-section{position:relative;padding:60px 22px 64px}
-.bg-pink{background:var(--pink3)}
-.bg-rose{background:var(--rose);color:#fff}
-.bg-cream{background:var(--cream)}
+section{position:relative;padding:64px 50px 70px;background:var(--teal);overflow:hidden}
+section > *{position:relative;z-index:2}
+/* 花イラスト */
+.fw{position:absolute;display:block;z-index:1;pointer-events:none}
+.fw svg{width:100%;height:auto;display:block;overflow:visible}
+.fw.top{z-index:3}
 
-/* ギンガムチェック帯（写真のテーブルクロス） */
-.gingham{height:16px;background-color:#fff;
-  background-image:linear-gradient(90deg,rgba(200,40,60,.55) 50%,transparent 50%),linear-gradient(rgba(200,40,60,.55) 50%,transparent 50%);
-  background-size:16px 16px}
-/* かごの編み目帯 */
-.weave{height:22px;background:repeating-conic-gradient(var(--basket) 0 25%,var(--basket2) 0 50%) 0 0/22px 22px}
-
-/* 見出し */
-.head{text-align:center;margin-bottom:30px}
-.head .lab{font-family:var(--en);font-size:15px;font-weight:500;letter-spacing:.24em;color:var(--gold)}
-.head h2{font-size:27px;font-weight:700;line-height:1.55;margin-top:10px;letter-spacing:.06em}
-.head .orn{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:16px}
-.head .orn::before,.head .orn::after{content:"";width:46px;height:1px;background:var(--gold)}
-.head .orn span{width:7px;height:7px;background:var(--rose);border-radius:50%}
-.bg-rose .head .lab{color:var(--gold2)}
-.bg-rose .head .orn::before,.bg-rose .head .orn::after{background:var(--gold2)}
-.bg-rose .head .orn span{background:#fff}
-.lead{text-align:center}
+/* 見出し（参考LP風：細めの白文字） */
+.ttl{text-align:center;font-weight:400;font-size:27px;letter-spacing:.1em;line-height:1.5}
+.ttl-en{text-align:center;font-family:var(--en);font-weight:400;font-size:14px;letter-spacing:.3em;margin-top:6px;opacity:.95}
+.ornh{white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:12px;font-size:21px;font-weight:500;letter-spacing:.14em;text-align:center;line-height:1.5}
+.ornh::before,.ornh::after{content:"";flex:none;width:18px;height:18px;border-radius:50%;
+  background:radial-gradient(circle,#fff 0 3px,transparent 3.5px),conic-gradient(from 0deg,#fff 0 8%,transparent 0 12.5%,#fff 0 20.5%,transparent 0 25%,#fff 0 33%,transparent 0 37.5%,#fff 0 45.5%,transparent 0 50%,#fff 0 58%,transparent 0 62.5%,#fff 0 70.5%,transparent 0 75%,#fff 0 83%,transparent 0 87.5%,#fff 0 95.5%,transparent 0);
+  -webkit-mask:radial-gradient(circle,#000 0 8.5px,transparent 9px);mask:radial-gradient(circle,#000 0 8.5px,transparent 9px)}
+.txt{text-align:center;font-size:18px;line-height:2}
+.txt+.txt{margin-top:1.1em}
+.mk{background:linear-gradient(transparent 64%,rgba(255,225,77,.55) 64%)}
 
 /* ===== 01 FV ===== */
-[id="01_FV"]{padding:0;background:var(--pink3)}
-.fv-photo{position:relative}
-.fv-top{text-align:center;padding:34px 20px 26px;background:var(--pink3)}
-.fv-top .brand{font-family:var(--en);font-size:14px;font-weight:500;letter-spacing:.3em;color:var(--gold)}
-.fv-top .en-title{font-family:var(--en);font-size:15px;letter-spacing:.34em;color:var(--rose);margin-top:14px}
-.fv-top h1{font-size:44px;font-weight:900;letter-spacing:.12em;line-height:1.3;margin-top:4px;color:var(--rose)}
-.fv-top .catch{font-size:20px;font-weight:700;margin-top:14px;letter-spacing:.08em}
-.fv-bottom{background:var(--rose);color:#fff;text-align:center;padding:24px 20px 26px}
-.fv-bottom .set{font-size:19px;font-weight:700;letter-spacing:.06em;line-height:1.7}
-.fv-bottom .set .pl{font-family:var(--en);font-weight:400;color:var(--gold2);margin:0 .3em}
-.fv-bottom .sub{font-size:15px;margin-top:6px;opacity:.9}
+[id="01_FV"]{padding:205px 26px 70px}
+.logo{display:flex;justify-content:center}
+.logo span{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--red);background:#fff;color:var(--red);display:flex;align-items:center;justify-content:center;font-family:var(--en);font-size:10px;font-weight:500;letter-spacing:.06em;line-height:1.1;text-align:center}
+.fv-title{text-align:center;font-weight:300;font-size:42px;letter-spacing:.14em;white-space:nowrap;line-height:1.3;margin-top:12px;padding-left:.2em}
+.fv-en{text-align:center;font-family:var(--en);font-weight:400;font-size:21px;letter-spacing:.14em;margin-top:2px}
+.fv-sub{text-align:center;font-family:var(--en);font-size:13px;letter-spacing:.3em;margin-top:10px}
+.bubble{position:absolute;right:14px;top:-58px;width:104px;height:104px;border-radius:50%;background:var(--yellow);color:var(--red);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:900;font-size:15px;line-height:1.35;letter-spacing:.04em;z-index:4}
+.bubble::after{content:"";position:absolute;left:10px;bottom:6px;border:10px solid transparent;border-top:16px solid var(--yellow);transform:rotate(38deg)}
+.bubble big{font-size:21px;display:block;line-height:1.1}
+.fv-copy{position:relative;margin-top:40px}
+.fv-photo{position:relative;margin:76px -26px 0}
+.fv-photo img{border-top:6px solid #fff;border-bottom:6px solid #fff}
 
-/* ===== 02 コンセプト ===== */
-.concept-photo{margin:0 -22px 34px}
-.concept p{text-align:center}
-.concept p+p{margin-top:1.1em}
-
-/* ===== 03 セット内容 ===== */
-.set-photo{border-radius:12px;overflow:hidden}
-.items{margin-top:30px;border-top:1px solid var(--gold2)}
-.item{display:flex;gap:16px;align-items:flex-start;padding:20px 2px;border-bottom:1px solid var(--gold2)}
-.item .no{flex:none;width:50px;height:50px;border-radius:50%;background:var(--rose);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--en);font-size:19px;font-weight:500;letter-spacing:0}
-.item h3{font-size:20px;font-weight:700;line-height:1.5}
-.item p{font-size:16.5px;line-height:1.75;margin-top:4px}
+/* ===== 02 中身（六角形） ===== */
+.hexes{position:relative;height:540px;margin:34px -26px 0}
+.hx{position:absolute;width:160px;text-align:center}
+.hex{width:160px;height:185px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:#fff}
+.hex img{width:100%;height:100%;object-fit:cover}
+.hx figcaption{margin-top:8px;line-height:1.35}
+.hx .jp{display:block;font-size:18px;font-weight:700;letter-spacing:.06em}
+.hx .en{display:inline-block;font-family:var(--en);font-size:12.5px;letter-spacing:.08em;padding:0 4px 3px;border-bottom:2px solid var(--yellow)}
 
 /* ===== POINT ===== */
-.point-no{display:flex;align-items:baseline;justify-content:center;gap:8px;font-family:var(--en);color:var(--gold)}
-.point-no small{font-size:15px;letter-spacing:.26em;font-weight:500}
-.point-no b{font-size:42px;font-weight:400;line-height:1;letter-spacing:0}
-.point-photo{border-radius:12px;overflow:hidden;margin-bottom:28px}
-.point p{text-align:center}
-.point p+p{margin-top:1.1em}
+.pt-no{text-align:center;font-family:var(--en);font-size:14px;letter-spacing:.3em}
+.pt-no b{font-weight:300;font-size:40px;letter-spacing:.04em;display:block;line-height:1.1}
+.plate{margin:30px -10px 30px;border-radius:50%/42%;overflow:hidden;border:7px solid #fff;background:#fff}
+.plate.sq{border-radius:14px}
+.name{text-align:center;margin-top:30px}
+.name .jp{font-size:22px;font-weight:500;letter-spacing:.12em}
+.name .en{font-family:var(--en);font-size:13.5px;letter-spacing:.08em;display:inline-block;padding:0 6px 3px;border-bottom:2px solid var(--yellow)}
+.name.red .en{border-color:#ff8fa3}
+.name + .txt{margin-top:12px}
+.tags{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 16px;margin-top:14px;font-size:15px;list-style:none}
+.tags span{display:inline-block;font-size:12.5px;border:1px solid rgba(255,255,255,.85);padding:0 6px;margin-right:6px;line-height:1.6}
+.notes-f{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:14px -20px 18px;list-style:none}
+.notes-f li{background:#fff;color:var(--ink);font-size:14.5px;font-weight:700;padding:2px 12px;border-radius:3px}
+.notes-f li::before{content:"✿ ";color:var(--pink)}
+.hr{width:60px;height:1px;background:rgba(255,255,255,.7);margin:36px auto}
 
-/* コーヒー2種 */
-.coffees{display:grid;gap:14px;margin-top:30px}
-.coffee{background:#fff;border-left:5px solid var(--rose);padding:16px 18px}
-.coffee.ml{border-left-color:var(--pink)}
-.coffee .nm{font-family:var(--en);font-size:21px;letter-spacing:.06em;font-weight:500;line-height:1.3}
-.coffee .ja{font-size:14px;color:var(--gold);font-weight:700;letter-spacing:.1em}
-.coffee p{font-size:16.5px;line-height:1.7;margin-top:6px;text-align:left}
-.coffee p+p{margin-top:2px}
-.note{font-size:14px;line-height:1.7;margin-top:16px;text-align:left;opacity:.85}
+/* シーン */
+.scenes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:30px -24px 0}
+.scene{background:#fff;color:var(--ink);border-radius:6px;padding:0 0 16px;text-align:center;overflow:hidden}
+.scene .ph{aspect-ratio:4/3;background:#e9e2dc center/cover no-repeat;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+.scene .ph:empty::after{content:attr(data-ph) "（Adobe Stock）";font-size:12px;color:#9a8f8a}
+.scene .ph img{width:100%;height:100%;object-fit:cover}
+.scene .en{font-family:var(--en);font-size:16px;letter-spacing:.08em;color:var(--red);font-weight:500}
+.scene:nth-child(2) .en{color:#e2862a}
+.scene:nth-child(3) .en{color:var(--teal2)}
+.scene:nth-child(4) .en{color:#c25a86}
+.scene h3{font-size:18.5px;font-weight:700;line-height:1.5;margin-top:2px;letter-spacing:.06em}
+.scene p{font-size:14.5px;line-height:1.65;margin-top:6px;letter-spacing:.03em}
 
-/* こんな方に */
-.scenes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}
-.scene{background:rgba(255,255,255,.08);border-top:2px solid var(--gold2);padding:16px 10px 14px;text-align:center}
-.scene .ic{font-family:var(--en);font-size:13px;letter-spacing:.2em;color:var(--gold2)}
-.scene h3{font-size:19px;font-weight:700;line-height:1.5;margin-top:4px}
-.scene p{font-size:14.5px;line-height:1.65;margin-top:6px;opacity:.92}
+/* 店舗情報 */
+.facts{display:flex;margin-top:30px;border-top:1px solid rgba(255,255,255,.7);border-bottom:1px solid rgba(255,255,255,.7)}
+.fact{flex:1;text-align:center;padding:14px 4px}
+.fact+.fact{border-left:1px solid rgba(255,255,255,.7)}
+.fact .k{font-size:13.5px;letter-spacing:.1em;opacity:.95}
+.fact .v{font-size:19px;font-weight:700;line-height:1.4}
+.fact .v .num{font-family:var(--en);font-size:30px;font-weight:400;color:var(--yellow)}
 
-/* 澤井珈琲について */
-.about p{text-align:center}
-.about p+p{margin-top:1.1em}
-.facts{display:flex;justify-content:center;gap:0;margin:30px 0 0;border-top:1px solid var(--gold2);border-bottom:1px solid var(--gold2)}
-.fact{flex:1;text-align:center;padding:16px 4px}
-.fact+.fact{border-left:1px solid var(--gold2)}
-.fact .k{font-size:13.5px;color:var(--gold);font-weight:700;letter-spacing:.08em}
-.fact .v{font-size:19px;font-weight:700;line-height:1.4;margin-top:2px}
-.fact .v .num{font-family:var(--en);font-size:30px;font-weight:500;letter-spacing:0;color:var(--rose)}
-
-/* 商品詳細（縦積み） */
-.spec{border-top:2px solid var(--rose)}
-.spec dl{padding:16px 2px;border-bottom:1px solid var(--gold2)}
-.spec dt{font-size:14.5px;font-weight:700;color:var(--rose);letter-spacing:.1em}
-.spec dd{font-size:16.5px;line-height:1.75;margin-top:4px}
-.caution{margin-top:26px;font-size:14px;line-height:1.75}
-.caution li{list-style:none;padding-left:1em;text-indent:-1em}
+/* 商品詳細（参考LPの白ボックス） */
+[id="06_商品詳細"]{padding:60px 24px 0}
+.specbox{background:#fff;color:var(--ink);border-radius:6px;padding:20px 18px;margin-top:28px}
+.specbox dl{padding:11px 0;border-bottom:1px dashed #cfdedd}
+.specbox dl:last-child{border-bottom:0}
+.specbox dt{font-size:15px;font-weight:700;letter-spacing:.06em}
+.specbox dt::before{content:"■";color:var(--teal2);margin-right:4px}
+.specbox dd{font-size:16px;line-height:1.75;letter-spacing:.03em}
+.notes{background:#fff;color:#6a6466;margin:40px -24px 0;padding:24px 22px 30px;font-size:14px;line-height:1.75;letter-spacing:.03em}
+.notes li{list-style:none;padding-left:1em;text-indent:-1em}
 </style>
 </head>
 <body>
+
+<!-- 水彩風の花（オリジナル描画） -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="wc" x="-25%" y="-25%" width="150%" height="150%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <linearGradient id="gPink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe0e8"/><stop offset="1" stop-color="#ec7f9c"/></linearGradient>
+    <linearGradient id="gPink2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f9b3c4"/><stop offset="1" stop-color="#d9557a"/></linearGradient>
+    <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0566d"/><stop offset="1" stop-color="#9c1530"/></linearGradient>
+    <linearGradient id="gRed2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2405a"/><stop offset="1" stop-color="#7e0f27"/></linearGradient>
+    <linearGradient id="gWhite" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".7" stop-color="#f3f6ec"/><stop offset="1" stop-color="#cfe4c2"/></linearGradient>
+    <linearGradient id="gYellow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1a0"/><stop offset="1" stop-color="#f5b324"/></linearGradient>
+    <linearGradient id="gLeaf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d684"/><stop offset="1" stop-color="#3f8b55"/></linearGradient>
+    <radialGradient id="gCenter"><stop offset="0" stop-color="#7a1028"/><stop offset="1" stop-color="#b8263f"/></radialGradient>
+  </defs>
+</svg>
+
 <div class="page">
 
 <!-- 01 FV -->
 <section id="01_FV">
-  <div class="fv-top">
-    <p class="brand">SAWAI COFFEE</p>
-    <p class="en-title">FLOWER BASKET GIFT</p>
-    <h1>花かごギフト</h1>
-    <p class="catch">お花とコーヒーを、<br>ひとつのかごに。</p>
+  <i class="fw" data-f="pom" style="left:-58px;top:-62px;width:210px;--r:8"></i>
+  <i class="fw" data-f="leaf" style="left:120px;top:120px;width:60px;--r:150"></i>
+  <i class="fw" data-f="star" style="left:105px;top:-24px;width:150px;--r:10"></i>
+  <i class="fw" data-f="yellow" style="left:228px;top:-70px;width:200px;--r:0"></i>
+  <i class="fw" data-f="leaf" style="left:205px;top:110px;width:56px;--r:200"></i>
+  <i class="fw" data-f="rose" style="left:295px;top:86px;width:130px;--r:20"></i>
+  <i class="fw" data-f="spray" style="left:255px;top:150px;width:80px;--r:30"></i>
+  <i class="fw" data-f="blossom" style="left:18px;top:150px;width:74px;--r:0"></i>
+  <i class="fw" data-f="spray" style="left:-10px;top:110px;width:70px;--r:-40"></i>
+  <i class="fw" data-f="rose" style="left:-62px;top:430px;width:120px;--r:-15"></i>
+  <i class="fw" data-f="blossom" style="left:320px;top:470px;width:80px;--r:12"></i>
+  <i class="fw" data-f="pom" style="left:325px;top:590px;width:110px;--r:30"></i>
+
+  <div class="logo"><span>SAWAI<br>COFFEE</span></div>
+  <h1 class="fv-title">花かごギフト</h1>
+  <p class="fv-en">-FLOWER BASKET-</p>
+  <p class="fv-sub">SAWAI COFFEE</p>
+
+  <div class="fv-copy">
+    <p class="txt">赤とピンクの小さな花束と<br>澤井珈琲のドリップコーヒーを<br>ひとつのかごに詰めました。<br>手さげのかごのまま<br>「どうぞ」と手渡せる、<br>花かごギフトです。</p>
   </div>
-  <div class="fv-photo"><img src="images/photo-wood.jpg" alt="お花とドリップコーヒーが入った花かごギフト"></div>
-  <div class="fv-bottom">
-    <p class="set">お花<span class="pl">+</span>ドリップコーヒー<span class="pl">+</span>花かご</p>
-    <p class="sub">そのまま渡せる、そのまま飾れる。</p>
+
+  <div class="fv-photo"><div class="bubble">お花と<big>コーヒー</big>の<br>花かご</div>
+    <img src="images/photo-wood.jpg" alt="お花とドリップコーヒーが入った花かごギフト">
   </div>
+  <i class="fw top" data-f="star" style="left:-40px;bottom:30px;width:120px;--r:-10"></i>
+  <i class="fw top" data-f="leaf" style="left:62px;bottom:20px;width:48px;--r:120"></i>
+  <i class="fw top" data-f="pom" style="right:-46px;bottom:-30px;width:150px;--r:15"></i>
 </section>
 
-<div class="gingham"></div>
+<!-- 02 中身 -->
+<section id="02_かごの中身">
+  <i class="fw" data-f="blossom" style="left:-20px;top:30px;width:70px"></i>
+  <i class="fw" data-f="spray" style="right:-10px;top:20px;width:80px;--r:20"></i>
+  <h2 class="ornh">花かごギフトの中身</h2>
+  <p class="ttl-en" style="margin-top:2px">WHAT'S INSIDE</p>
 
-<!-- 02 コンセプト -->
-<section id="02_コンセプト" class="bg-cream concept">
-  <div class="head">
-    <p class="lab">CONCEPT</p>
-    <h2>花を贈るように、<br>コーヒーを贈る。</h2>
-    <div class="orn"><span></span></div>
+  <div class="hexes">
+    <figure class="hx" style="left:0;top:0"><div class="hex"><img src="images/crop-flower.jpg" alt="花束"></div><figcaption><span class="jp">お花の花束</span><span class="en">Flower bouquet</span></figcaption></figure>
+    <figure class="hx" style="right:0;top:0"><div class="hex"><img src="images/crop-packs.jpg" alt="ドリップコーヒー" style="object-position:28% 50%"></div><figcaption><span class="jp">ドリップコーヒー</span><span class="en">Drip coffee</span></figcaption></figure>
+    <figure class="hx" style="left:calc(50% - 80px);top:262px"><div class="hex"><img src="images/crop-basket.jpg" alt="花かご"></div><figcaption><span class="jp">手さげの花かご</span><span class="en">Basket package</span></figcaption></figure>
   </div>
-  <div class="concept-photo"><img src="images/photo-pink.jpg" alt="ピンクの壁とギンガムチェックのテーブルに置いた花かごギフト"></div>
-  <p>かごの真ん中には、<br>赤とピンクの小さな花束。<br>まわりには、澤井珈琲の<br>ドリップコーヒーを詰めました。</p>
-  <p>ふたを開ける手間もなく、<br>手さげのかごのまま<br><b class="mk">「どうぞ」と手渡せる</b>ギフトです。</p>
+  <p class="txt" style="margin-top:22px;font-size:16px">ドリップコーヒー：<br><span class="tbd">種類数・袋数 要確認</span><br>お花：<span class="tbd">素材（造花など）要確認</span></p>
 </section>
 
-<!-- 03 セット内容 -->
-<section id="03_セット内容" class="bg-pink">
-  <div class="head">
-    <p class="lab">WHAT'S INSIDE</p>
-    <h2>かごの中身</h2>
-    <div class="orn"><span></span></div>
-  </div>
-  <div class="set-photo"><img src="images/crop-basket-sq.jpg" alt="花かごギフトのアップ"></div>
-  <div class="items">
-    <div class="item">
-      <div class="no">01</div>
-      <div><h3>お花の花束</h3><p>赤とピンクの花を<br>金のラッピングで束ねました。<br><span class="tbd">素材（造花など）要確認</span></p></div>
-    </div>
-    <div class="item">
-      <div class="no">02</div>
-      <div><h3>ドリップコーヒー</h3><p>モカ・レディー、<br>クイーンシバ ほか<br><span class="tbd">種類数・袋数 要確認</span></p></div>
-    </div>
-    <div class="item">
-      <div class="no">03</div>
-      <div><h3>手さげの花かご</h3><p>編みかご柄に<br>SAWAI COFFEEのプレート。<br>持ち手つきのパッケージです。</p></div>
-    </div>
-  </div>
+<!-- 03 POINT1 コーヒー -->
+<section id="03_POINT1_コーヒー">
+  <i class="fw" data-f="rose" style="left:-46px;top:60px;width:92px;--r:10"></i>
+  <i class="fw" data-f="blossom" style="left:-16px;top:190px;width:56px"></i>
+  <i class="fw" data-f="star" style="left:-34px;top:280px;width:80px"></i>
+  <i class="fw" data-f="pom" style="left:-48px;top:420px;width:92px;--r:30"></i>
+  <i class="fw" data-f="leaf" style="left:-10px;top:540px;width:46px;--r:30"></i>
+  <i class="fw" data-f="yellow" style="left:-40px;top:620px;width:84px"></i>
+  <i class="fw" data-f="rose" style="left:-44px;top:780px;width:86px;--r:40"></i>
+  <i class="fw" data-f="spray" style="left:-8px;top:900px;width:60px;--r:-20"></i>
+  <i class="fw" data-f="pom" style="right:-50px;top:40px;width:96px;--r:10"></i>
+  <i class="fw" data-f="yellow" style="right:-40px;top:180px;width:84px"></i>
+  <i class="fw" data-f="leaf" style="right:-12px;top:300px;width:46px;--r:-30"></i>
+  <i class="fw" data-f="star" style="right:-34px;top:370px;width:82px;--r:15"></i>
+  <i class="fw" data-f="rose" style="right:-46px;top:500px;width:88px"></i>
+  <i class="fw" data-f="blossom" style="right:-16px;top:640px;width:56px"></i>
+  <i class="fw" data-f="pom" style="right:-46px;top:730px;width:90px;--r:45"></i>
+  <i class="fw" data-f="star" style="right:-30px;top:870px;width:76px"></i>
+
+  <p class="pt-no">POINT<b>01</b></p>
+  <h2 class="ttl" style="margin-top:14px">カップ1杯ずつの<br>ドリップコーヒー</h2>
+  <div class="plate sq"><img src="images/crop-packs.jpg" alt="モカ・レディーとクイーンシバのドリップコーヒー"></div>
+  <p class="txt">お湯をそそぐだけの<br>ドリップバッグなので、<br>器具がなくても<br><b class="mk">いれたての1杯</b>が楽しめます。</p>
+
+  <div class="hr"></div>
+  <div class="name"><p class="jp">モカ・レディー</p><span class="en">MOCHA LADY</span></div>
+  <ul class="tags"><li><span>産地</span>エチオピア</li><li><span>焙煎</span>ハイロースト（中強煎り）</li></ul>
+  <ul class="notes-f"><li>花のような香り</li><li>プラムの甘み</li><li>酸味と苦みのバランス</li></ul>
+  <p class="txt">ふわっと広がる果実のような<br>香りと、プラムを思わせる<br><b class="mk">やさしい甘み</b>が特徴のモカ。<br>酸味と苦みのバランスがよく、<br>ブラックでも飲みやすい<br>やわらかな口当たりです。</p>
+
+  <div class="hr"></div>
+  <div class="name red"><p class="jp">クイーンシバ</p><span class="en">Queen Sheba</span></div>
+  <ul class="tags"><li><span>産地</span>エチオピア</li><li><span>タイプ</span>モカ</li></ul>
+  <ul class="notes-f"><li>ブルーベリーの香り</li><li>完熟プラムの甘み</li><li>フルボディ</li></ul>
+  <p class="txt">コーヒー発祥の地といわれる<br>エチオピアの希少なモカ。<br>フレッシュなブルーベリーの<br>ような香りと、<br>完熟プラムのような<br><b class="mk">優雅な甘み</b>。<br>ワインを思わせる<br>エキゾチックな香味で、<br>飲みごたえもしっかり。</p>
+
+  <p class="txt" style="margin-top:30px;font-size:14px">※そのほかのコーヒー：<br><span class="tbd">種類・味わい 要確認</span></p>
 </section>
 
-<div class="weave"></div>
+<!-- 04 POINT2 お花 -->
+<section id="04_POINT2_お花">
+  <i class="fw" data-f="leaf" style="left:-14px;top:40px;width:50px;--r:40"></i>
+  <i class="fw" data-f="pom" style="left:-50px;top:110px;width:96px"></i>
+  <i class="fw" data-f="star" style="left:-30px;top:240px;width:80px;--r:20"></i>
+  <i class="fw" data-f="rose" style="left:-46px;top:350px;width:88px"></i>
+  <i class="fw" data-f="yellow" style="left:-40px;top:470px;width:86px;--r:15"></i>
+  <i class="fw" data-f="blossom" style="left:-18px;top:600px;width:56px"></i>
+  <i class="fw" data-f="pom" style="left:-44px;top:700px;width:90px;--r:40"></i>
+  <i class="fw" data-f="leaf" style="right:-14px;top:30px;width:50px;--r:-40"></i>
+  <i class="fw" data-f="yellow" style="right:-44px;top:100px;width:90px"></i>
+  <i class="fw" data-f="rose" style="right:-44px;top:230px;width:86px;--r:30"></i>
+  <i class="fw" data-f="blossom" style="right:-16px;top:360px;width:58px"></i>
+  <i class="fw" data-f="star" style="right:-36px;top:440px;width:84px;--r:-10"></i>
+  <i class="fw" data-f="pom" style="right:-48px;top:570px;width:94px;--r:20"></i>
+  <i class="fw" data-f="spray" style="right:-10px;top:690px;width:60px"></i>
 
-<!-- 04 POINT1 -->
-<section id="04_POINT1_お花" class="bg-cream point">
-  <div class="point-no"><small>POINT</small><b>01</b></div>
-  <div class="head" style="margin-top:6px">
-    <h2>届いたら、<br>そのままテーブルへ。</h2>
-    <div class="orn"><span></span></div>
-  </div>
-  <div class="point-photo"><img src="images/crop-flower.jpg" alt="赤とピンクの花束"></div>
-  <p>花かごは、テーブルに置くだけで<br>ぱっと華やぐデザイン。</p>
-  <p>花瓶を用意しなくても、<br><b class="mk">かごのまま飾れる</b>ので、<br>受け取った方の手間もかかりません。</p>
+  <p class="pt-no">POINT<b>02</b></p>
+  <h2 class="ttl" style="margin-top:14px">置いておくだけで、<br>絵になる。</h2>
+  <div class="plate"><img src="images/crop-flower.jpg" alt="赤とピンクの花束"></div>
+  <p class="txt">かごの真ん中には、<br>赤とピンクの花を<br>金のラッピングで束ねた<br>小さな花束。</p>
+  <p class="txt">花瓶もラッピングのやり直しも<br>いりません。<br>テーブルやカウンターに<br><b class="mk">かごのまま置くだけで</b><br>ぱっと華やぐ一角に。</p>
 </section>
 
-<!-- 05 POINT2 -->
-<section id="05_POINT2_コーヒー" class="bg-pink point">
-  <div class="point-no"><small>POINT</small><b>02</b></div>
-  <div class="head" style="margin-top:6px">
-    <h2>カップ1杯ずつの<br>ドリップコーヒー</h2>
-    <div class="orn"><span></span></div>
-  </div>
-  <div class="point-photo"><img src="images/crop-packs.jpg" alt="モカ・レディーとクイーンシバのドリップコーヒー"></div>
-  <p>お湯をそそぐだけの<br>ドリップバッグなので、<br>器具がなくても<br><b class="mk">いれたての1杯</b>が楽しめます。</p>
-  <div class="coffees">
-    <div class="coffee ml">
-      <p class="ja">モカ・レディー</p>
-      <p class="nm">MOCHA LADY</p>
-      <p><span class="tbd">味わいの説明 要確認</span></p>
-    </div>
-    <div class="coffee">
-      <p class="ja">クイーンシバ（エチオピア産モカ）</p>
-      <p class="nm">Queen Sheba</p>
-      <p>シバの女王が愛したといわれる、<br>エキゾチックな香味のモカ。</p>
-    </div>
-  </div>
-  <p class="note">※そのほかのコーヒー：<span class="tbd">種類・味わい 要確認</span></p>
-</section>
-
-<!-- 06 POINT3 こんな方に -->
-<section id="06_POINT3_贈るシーン" class="bg-rose">
-  <div class="point-no" style="color:var(--gold2)"><small>POINT</small><b>03</b></div>
-  <div class="head" style="margin-top:6px">
-    <h2>こんな贈り物に</h2>
-    <div class="orn"><span></span></div>
-  </div>
+<!-- 05 シーン -->
+<section id="05_POINT3_贈るシーン">
+  <i class="fw" data-f="yellow" style="left:-50px;top:-40px;width:130px"></i>
+  <i class="fw" data-f="star" style="left:60px;top:-30px;width:90px;--r:20"></i>
+  <i class="fw" data-f="pom" style="right:-46px;top:-46px;width:140px;--r:15"></i>
+  <i class="fw" data-f="spray" style="right:80px;top:-6px;width:60px"></i>
+  <div style="height:56px"></div>
+  <p class="pt-no">POINT<b>03</b></p>
+  <h2 class="ttl" style="margin-top:14px">こんな贈り物に</h2>
   <div class="scenes">
-    <div class="scene"><p class="ic">BIRTHDAY</p><h3>お誕生日</h3><p>お花とコーヒーで<br>ささやかなお祝いを</p></div>
-    <div class="scene"><p class="ic">THANKS</p><h3>お礼・お返し</h3><p>「ありがとう」を<br>かごに込めて</p></div>
-    <div class="scene"><p class="ic">FAREWELL</p><h3>退職・送別</h3><p>手さげのまま<br>持ち帰れる</p></div>
-    <div class="scene"><p class="ic">CELEBRATION</p><h3>お祝い・内祝い</h3><p>テーブルが華やぐ<br>贈り物に</p></div>
+    <div class="scene"><div class="ph" data-ph="写真A"></div><p class="en">Birthday</p><h3>お誕生日</h3><p>お花とコーヒーで<br>ささやかなお祝いを</p></div>
+    <div class="scene"><div class="ph" data-ph="写真B"></div><p class="en">Thanks</p><h3>お礼・お返し</h3><p>「ありがとう」を<br>かごに込めて</p></div>
+    <div class="scene"><div class="ph" data-ph="写真C"></div><p class="en">Farewell</p><h3>退職・送別</h3><p>手さげのまま<br>持ち帰れる</p></div>
+    <div class="scene"><div class="ph" data-ph="写真D"></div><p class="en">Celebration</p><h3>お祝い・内祝い</h3><p>テーブルが華やぐ<br>贈り物に</p></div>
   </div>
 </section>
 
-<div class="gingham"></div>
-
-<!-- 07 澤井珈琲について -->
-<section id="07_澤井珈琲について" class="bg-cream about">
-  <div class="head">
-    <p class="lab">ABOUT US</p>
-    <h2>鳥取のコーヒー屋さん<br>澤井珈琲</h2>
-    <div class="orn"><span></span></div>
-  </div>
-  <p>空気がきれいで自然豊かな<br>鳥取県に焙煎工場をかまえ、<br>赤いコーヒー袋でおなじみの<br>コーヒー専門店です。</p>
-  <p>「美味しいコーヒーをお届けしたい」<br>その想いから生まれた味を、<br>花かごにのせてお届けします。</p>
-  <div class="facts">
-    <div class="fact"><p class="k">焙煎工場</p><p class="v">鳥取県</p></div>
-    <div class="fact"><p class="k">店舗</p><p class="v">全国<span class="num">11</span>店舗</p></div>
-  </div>
-</section>
-
-<!-- 08 商品詳細 -->
-<section id="08_商品詳細" class="bg-pink">
-  <div class="head">
-    <p class="lab">DETAIL</p>
-    <h2>商品詳細</h2>
-    <div class="orn"><span></span></div>
-  </div>
-  <div class="spec">
+<!-- 07 商品詳細 -->
+<section id="06_商品詳細">
+  <i class="fw" data-f="spray" style="left:-6px;top:20px;width:60px;--r:-30"></i>
+  <i class="fw" data-f="blossom" style="right:-10px;top:24px;width:60px"></i>
+  <h2 class="ornh">商品詳細</h2>
+  <div class="specbox">
     <dl><dt>商品名</dt><dd>花かごギフト <span class="tbd">正式名称 要確認</span></dd></dl>
     <dl><dt>内容</dt><dd>
       ・お花の花束 1束<br>
       ・ドリップコーヒー<br>　<span class="tbd">種類・袋数（例：8g×○袋）</span><br>
       ・花かご型パッケージ</dd></dl>
-    <dl><dt>産地</dt><dd>【クイーンシバ】エチオピア<br>【モカ・レディー】<span class="tbd">要確認</span></dd></dl>
+    <dl><dt>産地</dt><dd>【モカ・レディー】エチオピア<br>【クイーンシバ】エチオピア</dd></dl>
     <dl><dt>サイズ</dt><dd><span class="tbd">幅○×奥行○×高さ○cm</span></dd></dl>
     <dl><dt>賞味期限</dt><dd><span class="tbd">○日以上</span></dd></dl>
     <dl><dt>保存方法</dt><dd>高温多湿を避け冷所に保存してください</dd></dl>
     <dl><dt>配送温度帯</dt><dd>常温</dd></dl>
     <dl><dt>のし・メッセージカード</dt><dd><span class="tbd">対応可否 要確認</span></dd></dl>
   </div>
-  <ul class="caution">
+  <ul class="notes">
     <li>※写真はイメージです。お花の色・形は多少異なる場合がございます。</li>
     <li>※<span class="tbd">お花の取り扱い注意（水やり不要か等）要確認</span></li>
   </ul>
 </section>
 
 </div>
+
+<script>
+/* 水彩風の花を描く（静止画・動きなし） */
+(function(){
+  const ring=(n,r,len,w,fill,rot=0,op=1)=>{let s='';for(let i=0;i<n;i++){const a=360/n*i+rot;s+=`<ellipse cx="0" cy="${-(r+len/2)}" rx="${w}" ry="${len/2}" fill="${fill}" opacity="${op}" stroke="#fff" stroke-opacity=".55" stroke-width="1" transform="rotate(${a})"/>`}return s};
+  const petals=(n,d,fill,rot=0,sc=1)=>{let s='';for(let i=0;i<n;i++){s+=`<path d="${d}" fill="${fill}" stroke="#fff" stroke-opacity=".6" stroke-width="1.2" transform="rotate(${360/n*i+rot}) scale(${sc})"/>`}return s};
+  const F={
+    pom:()=>ring(30,34,58,10,'url(#gPink)',0)+ring(24,22,50,10,'url(#gPink)',7)+ring(18,10,40,9,'url(#gPink2)',3)+ring(12,0,26,7,'url(#gPink2)',11)+'<circle r="9" fill="#d9557a"/>',
+    rose:()=>{const p='M0 0 C 34 -8 46 -60 0 -86 C -46 -60 -34 -8 0 0Z';return petals(7,p,'url(#gRed)',0)+petals(6,p,'url(#gRed2)',26,.72)+petals(5,p,'url(#gRed)',12,.46)+'<circle r="15" fill="url(#gCenter)"/>'+[0,72,144,216,288].map(a=>`<circle cx="0" cy="-7" r="2.4" fill="#f2c94c" transform="rotate(${a})"/>`).join('')},
+    star:()=>{const p='M0 -4 C 28 -30 22 -70 0 -94 C -22 -70 -28 -30 0 -4Z';let c='';for(let i=0;i<28;i++)c+=`<line x1="0" y1="-6" x2="0" y2="${-18-(i%3)*5}" stroke="#5b3f8f" stroke-width="2.2" stroke-linecap="round" transform="rotate(${i*360/28})"/>`;return petals(6,p,'url(#gWhite)',0)+c+'<circle r="7" fill="#f4efe0"/>'+'<circle r="3" fill="#7d63a8"/>'},
+    yellow:()=>{const p='M0 -10 C 22 -34 18 -82 0 -94 C -18 -82 -22 -34 0 -10Z';let d='';for(let i=0;i<16;i++)d+=`<circle cx="0" cy="-24" r="3.2" fill="#f08a24" transform="rotate(${i*22.5})"/>`;return petals(14,p,'url(#gYellow)',0)+'<circle r="22" fill="#b6d35a"/>'+d+'<circle r="10" fill="#8fbd3f"/>'},
+    blossom:()=>{const p='M0 0 C 30 -10 34 -60 8 -70 Q 0 -60 -8 -70 C -34 -60 -30 -10 0 0Z';let d='';for(let i=0;i<10;i++)d+=`<line x1="0" y1="0" x2="0" y2="-20" stroke="#e89a3c" stroke-width="1.6" transform="rotate(${i*36})"/><circle cx="0" cy="-21" r="2.6" fill="#f5c542" transform="rotate(${i*36})"/>`;return petals(5,p,'url(#gPink)',0)+d},
+    leaf:()=>'<path d="M0 90 C 40 50 44 -40 0 -95 C -44 -40 -40 50 0 90Z" fill="url(#gLeaf)" stroke="#fff" stroke-opacity=".5" stroke-width="1.2"/><path d="M0 85 L0 -80" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>'+[ -40,-10,20,50].map(y=>`<path d="M0 ${y} L22 ${y-22} M0 ${y} L-22 ${y-22}" stroke="#fff" stroke-opacity=".45" stroke-width="1.4"/>`).join(''),
+    spray:()=>{let s='';for(let i=0;i<9;i++){const a=-70+i*17.5,l=60+(i%3)*18;s+=`<g transform="rotate(${a})"><line x1="0" y1="40" x2="0" y2="${-l}" stroke="#c9cf5c" stroke-width="2"/><circle cx="0" cy="${-l}" r="5" fill="#e6e47a"/><circle cx="0" cy="${-l}" r="2.2" fill="#fff8c4"/></g>`}return s}
+  };
+  document.querySelectorAll('.fw').forEach(el=>{
+    const r=getComputedStyle(el).getPropertyValue('--r')||0;
+    el.innerHTML=`<svg viewBox="-100 -100 200 200"><g filter="url(#wc)" transform="rotate(${parseFloat(r)||0})">${F[el.dataset.f]()}</g></svg>`;
+  });
+})();
+</script>
 </body>
 </html>
