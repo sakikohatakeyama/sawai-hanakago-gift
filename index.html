@@ -85,7 +85,7 @@ section > *{position:relative;z-index:2}
 /* シーン */
 .scenes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0 0}
 .scene{background:#fff;color:var(--ink);border-radius:6px;padding:0 0 16px;text-align:center;overflow:hidden}
-.scene .ph{aspect-ratio:4/3;background:#e9e2dc center/cover no-repeat;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+.scene .ph{aspect-ratio:1/1;background:#e9e2dc center/cover no-repeat;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
 .scene .ph:empty::after{content:attr(data-ph) "（Adobe Stock）";font-size:12px;color:#9a8f8a}
 .scene .ph img{width:100%;height:100%;object-fit:cover}
 .scene .en{font-family:var(--en);font-size:16px;letter-spacing:.08em;color:var(--red);font-weight:500}
@@ -188,10 +188,10 @@ section > *{position:relative;z-index:2}
     <p class="pt-no">POINT<b>03</b></p>
   <h2 class="ttl">こんな贈り物に</h2>
   <div class="scenes">
-    <div class="scene"><div class="ph" data-ph="写真A"></div><p class="en">Birthday</p><h3>お誕生日</h3><p>お花とコーヒーで<br>ささやかなお祝いを</p></div>
-    <div class="scene"><div class="ph" data-ph="写真B"></div><p class="en">Thanks</p><h3>お礼・お返し</h3><p>「ありがとう」を<br>かごに込めて</p></div>
-    <div class="scene"><div class="ph" data-ph="写真C"></div><p class="en">Farewell</p><h3>退職・送別</h3><p>手さげのまま<br>持ち帰れる</p></div>
-    <div class="scene"><div class="ph" data-ph="写真D"></div><p class="en">Celebration</p><h3>お祝い・内祝い</h3><p>テーブルが華やぐ<br>贈り物に</p></div>
+    <div class="scene"><div class="ph"><img src="images/scene-birthday.jpg" alt="誕生日に花かごを手渡すイラスト"></div><p class="en">Birthday</p><h3>お誕生日</h3><p>お花とコーヒーで<br>ささやかなお祝いを</p></div>
+    <div class="scene"><div class="ph"><img src="images/scene-thanks.jpg" alt="お礼に花かごを手渡すイラスト"></div><p class="en">Thanks</p><h3>お礼・お返し</h3><p>「ありがとう」を<br>かごに込めて</p></div>
+    <div class="scene"><div class="ph"><img src="images/scene-farewell.jpg" alt="退職祝いに花かごを手渡すイラスト"></div><p class="en">Farewell</p><h3>退職・送別</h3><p>おつかれさまの<br>気持ちを込めて</p></div>
+    <div class="scene"><div class="ph"><img src="images/scene-celebration.jpg" alt="内祝いに花かごを手渡すイラスト"></div><p class="en">Celebration</p><h3>お祝い・内祝い</h3><p>出産内祝いや<br>お祝いのお返しに</p></div>
   </div>
 </section>
 
