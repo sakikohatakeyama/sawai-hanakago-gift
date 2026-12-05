@@ -43,16 +43,15 @@ section > *{position:relative;z-index:2}
 
 /* ===== 01 FV ===== */
 [id="01_FV"]{padding:0 0 40px}
-.fv-photo{position:relative;height:640px;overflow:hidden}
+.fv-photo{position:relative;height:560px;overflow:hidden}
 .fv-photo img{width:100%;height:100%;object-fit:cover;object-position:46% 50%}
-.fv-photo::after{content:"";position:absolute;left:0;right:0;bottom:0;height:46%;background:linear-gradient(rgba(40,90,88,0),rgba(40,90,88,.82) 70%,var(--teal));z-index:1}
-.fv-text{position:absolute;left:0;right:0;bottom:22px;text-align:center;z-index:2}
+.fv-text{text-align:center;padding:22px 10px 0}
 .fv-brand{font-family:var(--en);font-size:14px;letter-spacing:.34em;font-weight:500}
-.fv-title{font-weight:500;font-size:54px;letter-spacing:.08em;line-height:1.25;margin-top:4px;white-space:nowrap;text-shadow:0 2px 12px rgba(0,0,0,.18)}
+.fv-title{font-weight:500;font-size:54px;letter-spacing:.08em;line-height:1.25;margin-top:4px;white-space:nowrap;}
 .fv-en{font-family:var(--en);font-size:16px;letter-spacing:.2em;margin-top:4px}
 .bubble{position:absolute;right:14px;top:16px;width:108px;height:108px;border-radius:50%;background:var(--yellow);color:var(--red);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:900;font-size:15px;line-height:1.35;letter-spacing:.04em;z-index:4}
 .bubble big{font-size:21px;display:block;line-height:1.1}
-.fv-lead{padding:14px 22px 0}
+.fv-lead{padding:18px 22px 0}
 .fv-catch{text-align:center;font-size:28px;font-weight:700;line-height:1.5;letter-spacing:.08em;margin-bottom:16px}
 
 /* ===== 02 中身（六角形） ===== */
@@ -125,11 +124,11 @@ section > *{position:relative;z-index:2}
   <div class="fv-photo">
     <img src="images/photo-wood.jpg" alt="お花とドリップコーヒーが入った花かごギフト">
     <div class="bubble">お花と<big>コーヒー</big>の<br>花かご</div>
-    <div class="fv-text">
-      <p class="fv-brand">SAWAI COFFEE</p>
-      <h1 class="fv-title">花かごギフト</h1>
-      <p class="fv-en">-FLOWER BASKET GIFT-</p>
-    </div>
+  </div>
+  <div class="fv-text">
+    <p class="fv-brand">SAWAI COFFEE</p>
+    <h1 class="fv-title">花かごギフト</h1>
+    <p class="fv-en">-FLOWER BASKET GIFT-</p>
   </div>
   <div class="fv-lead">
     <p class="fv-catch">花束を贈るように、<br>コーヒーを贈ろう。</p>
